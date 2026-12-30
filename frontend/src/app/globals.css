@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 18px;
+    background-color: #f8f9ff;
+    color: #0d1c2e;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-noto-sans), var(--font-noto-sans-tamil), sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    background-color: #f8f9ff;
+    color: #0d1c2e;
+  }
+
+  :focus-visible {
+    outline: 3px solid #3755c3;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.touch-target {
+  min-height: 56px;
+}

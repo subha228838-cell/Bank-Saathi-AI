@@ -1,0 +1,11 @@
+{
+  "name": "Bank Saathi AI",
+  "short_name": "Bank Saathi",
+  "description": "Accessible multilingual banking guidance platform (Independent guide — no login, no transactions).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FF",
+  "theme_color": "#002856",
+  "lang": "en",
+  "icons": []
+}

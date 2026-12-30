@@ -1,0 +1,791 @@
+{
+  "languages": [
+    {
+      "code": "ta",
+      "name_native": "தமிழ் (Tamil)",
+      "name_english": "Tamil",
+      "direction": "ltr",
+      "display_order": 1
+    },
+    {
+      "code": "en",
+      "name_native": "English",
+      "name_english": "English",
+      "direction": "ltr",
+      "display_order": 2
+    }
+  ],
+  "sources": [
+    {
+      "key": "rbi-basic",
+      "title": "RBI Basic Banking Guide (SAMPLE)",
+      "url": "https://www.rbi.org.in/",
+      "publisher": "Reserve Bank of India (SAMPLE Reference)",
+      "source_type": "rbi",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "key": "rbi-kyc",
+      "title": "RBI KYC Guide (SAMPLE)",
+      "url": "https://www.rbi.org.in/",
+      "publisher": "Reserve Bank of India (SAMPLE Reference)",
+      "source_type": "rbi",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "key": "sample-bank-a",
+      "title": "Sample Public Bank A Official Guide (SAMPLE)",
+      "url": "https://example.org/sample-public-bank-a",
+      "publisher": "Sample Public Bank A (SAMPLE)",
+      "source_type": "official_bank",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "key": "sample-bank-b",
+      "title": "Sample Public Bank B KYC Notice (SAMPLE)",
+      "url": "https://example.org/sample-public-bank-b",
+      "publisher": "Sample Public Bank B (SAMPLE)",
+      "source_type": "official_bank",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    }
+  ],
+  "banks": [
+    {
+      "slug": "sample-public-bank-a",
+      "name": "Sample Public Bank A",
+      "official_website": "https://example.org/sample-public-bank-a",
+      "source_key": "sample-bank-a",
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "slug": "sample-public-bank-b",
+      "name": "Sample Public Bank B",
+      "official_website": "https://example.org/sample-public-bank-b",
+      "source_key": "sample-bank-b",
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "slug": "sample-rural-bank-c",
+      "name": "Sample Rural Bank C",
+      "official_website": "https://example.org/sample-rural-bank-c",
+      "source_key": "rbi-basic",
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    }
+  ],
+  "services": [
+    {
+      "slug": "account-opening",
+      "icon_key": "landmark",
+      "display_order": 1,
+      "is_primary_tile": true,
+      "is_available_phase1": true,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Open Account",
+          "short_description": "A savings account keeps your money safe in a bank and lets you deposit or withdraw money anytime."
+        },
+        "ta": {
+          "name": "கணக்கு தொடங்கு",
+          "short_description": "சேமிப்புக் கணக்கு உங்கள் பணத்தை வங்கியில் பாதுகாப்பாக வைத்து, எப்போது வேண்டுமானாலும் பணம் போடவும் எடுக்கவும் உதவும்."
+        }
+      }
+    },
+    {
+      "slug": "deposit-withdraw",
+      "icon_key": "wallet",
+      "display_order": 2,
+      "is_primary_tile": true,
+      "is_available_phase1": false,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Deposit / Withdraw",
+          "short_description": "Put money into your account or take money out safely. Full guide coming in Phase 2."
+        },
+        "ta": {
+          "name": "பணம் போட / எடுக்க",
+          "short_description": "உங்கள் கணக்கில் பணம் செலுத்த அல்லது எடுக்க உதவும் வழிகாட்டி (நிலை 2-ல் வரும்)."
+        }
+      }
+    },
+    {
+      "slug": "kyc-update",
+      "icon_key": "id-card",
+      "display_order": 3,
+      "is_primary_tile": true,
+      "is_available_phase1": true,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Update KYC",
+          "short_description": "KYC means checking your identity and address with official documents so your account stays active."
+        },
+        "ta": {
+          "name": "KYC புதுப்பிப்பு",
+          "short_description": "KYC என்றால் உங்கள் கணக்கு செயல்பாட்டில் இருக்க அடையாளம் மற்றும் முகவரியை அதிகாரப்பூர்வ ஆவணங்களால் சரிபார்ப்பதாகும்."
+        }
+      }
+    },
+    {
+      "slug": "passbook",
+      "icon_key": "book-open",
+      "display_order": 4,
+      "is_primary_tile": true,
+      "is_available_phase1": false,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Passbook",
+          "short_description": "Update or get a new passbook to see your entries. Full guide coming in Phase 2."
+        },
+        "ta": {
+          "name": "பாஸ்புக்",
+          "short_description": "பாஸ்புக் புதுப்பித்தல் மற்றும் புதிய பாஸ்புக் பெறுதல் (நிலை 2-ல் வரும்)."
+        }
+      }
+    },
+    {
+      "slug": "atm-card",
+      "icon_key": "credit-card",
+      "display_order": 5,
+      "is_primary_tile": true,
+      "is_available_phase1": false,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "ATM Card",
+          "short_description": "Apply for, collect, or safely block a debit card. Full guide coming in Phase 2."
+        },
+        "ta": {
+          "name": "ATM அட்டை",
+          "short_description": "ATM அட்டை விண்ணப்பம், பெறுதல் மற்றும் பாதுகாப்பாக நிறுத்துதல் (நிலை 2-ல் வரும்)."
+        }
+      }
+    },
+    {
+      "slug": "loans-other",
+      "icon_key": "plus-circle",
+      "display_order": 6,
+      "is_primary_tile": true,
+      "is_available_phase1": false,
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Loans & Other",
+          "short_description": "Loans, nomination, and other banking services. Full guide coming in Phase 2."
+        },
+        "ta": {
+          "name": "கடன்கள் & பிற",
+          "short_description": "கடன்கள், வாரிசு நியமனம் மற்றும் பிற சேவைகள் (நிலை 2-ல் வரும்)."
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "slug": "photo-id-proof",
+      "icon_key": "id-card",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Photo ID Proof",
+          "explanation": "Bring original + 1 clear photocopy (for example Aadhaar, Voter ID, Passport, or Driving Licence).",
+          "missing_advice": "Check if you have another government photo ID listed as an alternative. If not, ask at the enquiry desk before waiting in line."
+        },
+        "ta": {
+          "name": "புகைப்பட அடையாள சான்று",
+          "explanation": "அசல் + 1 தெளிவான நகல் கொண்டு செல்லவும் (உதா: ஆதார், வாக்காளர் அட்டை, பாஸ்போர்ட் அல்லது ஓட்டுநர் உரிமம்).",
+          "missing_advice": "வேறு அரசு புகைப்பட அடையாள அட்டை உள்ளதா எனப் பார்க்கவும். இல்லையெனில் வரிசையில் நிற்கும் முன் விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "voter-id-alt",
+      "icon_key": "badge-check",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Voter ID / Driving Licence / Passport",
+          "explanation": "Other officially valid documents accepted by banks as identity proof (confirm with your branch)."
+        },
+        "ta": {
+          "name": "வாக்காளர் அட்டை / ஓட்டுநர் உரிமம் / பாஸ்போர்ட்",
+          "explanation": "அடையாள சான்றாக வங்கிகள் ஏற்றுக்கொள்ளும் பிற அதிகாரப்பூர்வ ஆவணங்கள் (உங்கள் கிளையில் உறுதிப்படுத்தவும்)."
+        }
+      }
+    },
+    {
+      "slug": "address-proof",
+      "icon_key": "home",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Address Proof",
+          "explanation": "Document showing your current home address (original + 1 photocopy). Often the same ID card works if it has your current address.",
+          "missing_advice": "If your ID has an old address, ask the bank what current address documents or self-declaration they accept."
+        },
+        "ta": {
+          "name": "முகவரி சான்று",
+          "explanation": "தற்போதைய வீட்டு முகவரி உள்ள ஆவணம் (அசல் + 1 நகல்). உங்கள் அடையாள அட்டையிலேயே சரியான முகவரி இருந்தால் அதுவே போதும்.",
+          "missing_advice": "அடையாள அட்டையில் பழைய முகவரி இருந்தால், தற்போதைய முகவரிக்காக எந்த ஆவணத்தை ஏற்கிறார்கள் என வங்கியில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "utility-bill-alt",
+      "icon_key": "file-text",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Recent Official Utility / Address Document",
+          "explanation": "Ask the bank staff whether a recent electricity/water bill or rental agreement is accepted for your branch."
+        },
+        "ta": {
+          "name": "சமீபத்திய மின்சாரம் / நீர் ரசீது",
+          "explanation": "சமீபத்திய மின்சாரம்/நீர் கட்டண ரசீது அல்லது வாடகை ஒப்பந்தம் ஏற்கப்படுமா என வங்கி ஊழியரிடம் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "passport-photos",
+      "icon_key": "camera",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "2 Passport-Size Photos",
+          "explanation": "Recent colour photos to stick on your account opening form.",
+          "missing_advice": "Visit a nearby photo studio before going, or ask at the enquiry desk if digital photo capture is available."
+        },
+        "ta": {
+          "name": "2 பாஸ்போர்ட் அளவு புகைப்படங்கள்",
+          "explanation": "விண்ணப்பப் படிவத்தில் ஒட்ட சமீபத்திய வண்ணப் புகைப்படங்கள்.",
+          "missing_advice": "வங்கிக்கு செல்லும் முன் அருகிலுள்ள போட்டோ ஸ்டுடியோவில் எடுக்கவும், அல்லது டிஜிட்டல் புகைப்பட வசதி உள்ளதா என விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "pan-or-form60",
+      "icon_key": "file-check",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "PAN Card (or Form 60 if no PAN)",
+          "explanation": "Carry your PAN card copy if you have one. If you do not have PAN, ask bank staff for Form 60.",
+          "missing_advice": "Do not worry if you do not have a PAN card — ask the enquiry desk for Form 60 (SAMPLE guidance; confirm at branch)."
+        },
+        "ta": {
+          "name": "PAN அட்டை (இல்லையெனில் படிவம் 60)",
+          "explanation": "PAN அட்டை இருந்தால் அதன் நகலை எடுத்துச் செல்லவும். இல்லையெனில் வங்கி ஊழியரிடம் படிவம் 60 கேட்கவும்.",
+          "missing_advice": "PAN அட்டை இல்லையென்றால் கவலைப்பட வேண்டாம் — விசாரணை மையத்தில் படிவம் 60 கிடைக்குமா எனக் கேட்கவும் (மாதிரி வழிகாட்டல்)."
+        }
+      }
+    },
+    {
+      "slug": "existing-passbook",
+      "icon_key": "book-open",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Existing Passbook (for KYC)",
+          "explanation": "Helps staff look up your existing account quickly when updating KYC.",
+          "missing_advice": "Ask at the enquiry desk how to find your account details safely without your passbook."
+        },
+        "ta": {
+          "name": "பழைய பாஸ்புக் (KYC-க்கு)",
+          "explanation": "KYC புதுப்பிக்கும்போது உங்கள் கணக்கை ஊழியர்கள் எளிதில் கண்டறிய உதவும்.",
+          "missing_advice": "பாஸ்புக் இல்லையெனில் உங்கள் கணக்கு விவரத்தை பாதுகாப்பாக கண்டறிய விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "ballpoint-pen",
+      "icon_key": "pen-tool",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Blue or Black Ballpoint Pen",
+          "explanation": "Carrying your own pen saves waiting time while filling the paper form.",
+          "missing_advice": "Ask gently at the enquiry desk or writing counter if a pen is available."
+        },
+        "ta": {
+          "name": "நீல அல்லது கருப்பு பேனா",
+          "explanation": "உங்கள் சொந்த பேனாவை எடுத்துச் செல்வது படிவம் நிரப்பும்போது நேரத்தை மிச்சப்படுத்தும்.",
+          "missing_advice": "பேனா இல்லையெனில் விசாரணை மையம் அல்லது எழுதும் மேசையில் கேட்கவும்."
+        }
+      }
+    }
+  ],
+  "glossary_terms": [
+    {
+      "slug": "kyc",
+      "service_slug": "kyc-update",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "term": "KYC (Know Your Customer)",
+          "plain_explanation": "KYC simply means the bank checks who you are and where you live using official ID and address documents."
+        },
+        "ta": {
+          "term": "KYC (வாடிக்கையாளர் அறிதல்)",
+          "plain_explanation": "KYC என்றால் அதிகாரப்பூர்வ அடையாள மற்றும் முகவரி ஆவணங்கள் மூலம் நீங்கள் யார், எங்கு வசிக்கிறீர்கள் என்பதை வங்கி சரிபார்ப்பதாகும்."
+        }
+      }
+    },
+    {
+      "slug": "nomination",
+      "service_slug": "account-opening",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "term": "Nomination",
+          "plain_explanation": "Adding the name of a trusted family member who can claim the money in your account if something happens to you."
+        },
+        "ta": {
+          "term": "வாரிசு நியமனம் (Nomination)",
+          "plain_explanation": "உங்களுக்கு ஏதாவது நேர்ந்தால் உங்கள் கணக்கிலுள்ள பணத்தைப் பெற நம்பிக்கையான குடும்ப உறுப்பினர் பெயரை சேர்ப்பதாகும்."
+        }
+      }
+    },
+    {
+      "slug": "self-attested",
+      "service_slug": "account-opening",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "term": "Self-Attested Copy",
+          "plain_explanation": "A photocopy where you write your signature and date at the bottom to confirm the copy is yours."
+        },
+        "ta": {
+          "term": "சுய கையொப்ப நகல் (Self-Attested)",
+          "plain_explanation": "ஆவண நகலின் கீழே உங்கள் கையொப்பத்தையும் தேதியையும் போட்டு இது என்னுடைய நகல் என உறுதி செய்வதாகும்."
+        }
+      }
+    },
+    {
+      "slug": "form-60",
+      "service_slug": "account-opening",
+      "source_key": "rbi-basic",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "term": "Form 60",
+          "plain_explanation": "A simple paper form used if you do not have a PAN card. Bank staff will give it to you if needed."
+        },
+        "ta": {
+          "term": "படிவம் 60 (Form 60)",
+          "plain_explanation": "உங்களிடம் PAN அட்டை இல்லையென்றால் பயன்படும் எளிய படிவம். தேவைப்பட்டால் வங்கி ஊழியர் தருவார்."
+        }
+      }
+    }
+  ],
+  "procedures": [
+    {
+      "service_slug": "account-opening",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-basic",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Open a Savings Account (SAMPLE)",
+          "summary": "Simple common steps to prepare your documents and open a basic savings account at any bank.",
+          "questions_to_ask": "Where is the account opening desk?\nIs a minimum balance needed for this account?\nWhen will my passbook be ready?\nDo I need Form 60 if I do not have a PAN card?"
+        },
+        "ta": {
+          "title": "சேமிப்புக் கணக்கு தொடங்குதல் (மாதிரி)",
+          "summary": "எந்த வங்கியிலும் ஆவணங்களைத் தயார் செய்து அடிப்படைச் சேமிப்புக் கணக்கைத் தொடங்க எளிய பொது வழிகள்.",
+          "questions_to_ask": "கணக்கு தொடங்கும் மேசை எங்குள்ளது?\nஇந்தக் கணக்கிற்கு குறைந்தபட்ச இருப்புத் தொகை தேவையா?\nஎன் பாஸ்புக் எப்போது கிடைக்கும்?\nPAN அட்டை இல்லையென்றால் படிவம் 60 தேவையா?"
+        }
+      },
+      "documents": [
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 1 },
+        { "slug": "address-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "utility-bill-alt", "order": 2 },
+        { "slug": "passport-photos", "is_required": true, "copies_needed": 2, "alternative_slug": null, "order": 3 },
+        { "slug": "pan-or-form60", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 4 },
+        { "slug": "ballpoint-pen", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 5 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "before_bank",
+          "translations": {
+            "en": {
+              "title": "Check and pack your documents",
+              "instruction": "Keep your original ID proof, address proof, photocopies, and 2 passport photos in one safe folder.",
+              "recovery_advice": "If any item is missing, check the alternatives in your checklist or call the branch before travelling."
+            },
+            "ta": {
+              "title": "உங்கள் ஆவணங்களை சரிபார்த்து எடுத்து வைக்கவும்",
+              "instruction": "அசல் அடையாள சான்று, முகவரி சான்று, நகல்கள் மற்றும் 2 பாஸ்போர்ட் புகைப்படங்களை ஒரு கோப்பில் பாதுகாப்பாக வைக்கவும்.",
+              "recovery_advice": "ஏதேனும் ஆவணம் இல்லையென்றால் சரிபார்ப்புப் பட்டியலில் உள்ள மாற்று ஆவணத்தைப் பார்க்கவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Go to the enquiry desk",
+              "instruction": "Ask politely for a new Savings Account opening form. Take a queue token if the branch uses tokens.",
+              "recovery_advice": "If you are unsure which desk to go to, show your screen request to the guard or receptionist."
+            },
+            "ta": {
+              "title": "விசாரணை மையத்திற்கு செல்லவும்",
+              "instruction": "புதிய சேமிப்புக் கணக்கு விண்ணப்பப் படிவம் கேட்கவும். டோக்கன் முறை இருந்தால் டோக்கன் எடுத்துக் கொள்ளவும்.",
+              "recovery_advice": "எந்த மேசைக்கு செல்வது எனத் தெரியாவிட்டால் உங்கள் திரையை காவலர் அல்லது வரவேற்பாளரிடம் காட்டவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Fill the form carefully",
+              "instruction": "Write your name in CAPITAL letters exactly as printed on your ID proof. Leave unclear boxes blank to confirm with staff.",
+              "recovery_advice": "If you make a mistake, do not overwrite repeatedly — ask staff whether to cross out and sign or use a fresh form."
+            },
+            "ta": {
+              "title": "படிவத்தை கவனமாக நிரப்பவும்",
+              "instruction": "அடையாள அட்டையில் உள்ளபடியே உங்கள் பெயரை பெரிய எழுத்துகளில் எழுதவும். புரியாத கட்டங்களை ஊழியரிடம் கேட்டு நிரப்பவும்.",
+              "recovery_advice": "தவறு நேர்ந்தால் திருத்தி எழுதாமல், அடித்து கையொப்பமிடலாமா அல்லது புதிய படிவம் வாங்கலாமா என ஊழியரிடம் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Attach photos and photocopies",
+              "instruction": "Paste your passport photos and attach self-attested photocopies of your ID and address proofs. Keep originals ready to show.",
+              "recovery_advice": "Ask at the desk if you need glue or a stapler."
+            },
+            "ta": {
+              "title": "புகைப்படம் மற்றும் நகல்களை இணைக்கவும்",
+              "instruction": "புகைப்படங்களை ஒட்டி, அடையாள மற்றும் முகவரி சான்றுகளின் சுய கையொப்ப நகல்களை இணைக்கவும். அசல் ஆவணங்களைக் காட்டத் தயாராக வைக்கவும்.",
+              "recovery_advice": "பசை அல்லது ஸ்டேப்லர் தேவைப்பட்டால் மேசையில் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 5,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Submit form and show originals",
+              "instruction": "Hand over the filled form and copies to the staff member. Show your original documents for checking and take all originals back.",
+              "recovery_advice": "Before leaving the counter, double-check that every original card is back inside your folder."
+            },
+            "ta": {
+              "title": "படிவத்தைச் சமர்ப்பித்து அசல் ஆவணங்களைக் காட்டவும்",
+              "instruction": "நிரப்பிய படிவத்தையும் நகல்களையும் ஊழியரிடம் கொடுக்கவும். அசல் ஆவணங்களைக் காட்டி சரிபார்த்தபின் அனைத்தையும் திரும்பப் பெறவும்.",
+              "recovery_advice": "கவுண்டரை விட்டு நகரும் முன் அனைத்து அசல் அட்டைகளும் உங்கள் கோப்பில் உள்ளதா எனச் சரிபார்க்கவும்."
+            }
+          }
+        },
+        {
+          "order": 6,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Collect receipt and ask next date",
+              "instruction": "Ask for an acknowledgement slip or reference number and ask when your passbook or account message will arrive.",
+              "recovery_advice": "Never share your future ATM PIN or OTP with anyone over phone or in person."
+            },
+            "ta": {
+              "title": "ஒப்புகை ரசீதைப் பெற்று அடுத்த தேதியைக் கேட்கவும்",
+              "instruction": "ஒப்புகை ரசீது அல்லது குறிப்பு எண்ணைக் கேட்டுப் பெற்று, பாஸ்புக் அல்லது கணக்கு தகவல் எப்போது வரும் எனக் கேட்கவும்.",
+              "recovery_advice": "உங்கள் ATM PIN அல்லது OTP எண்ணை தொலைபேசியிலோ நேரிலோ யாரிடமும் பகிர வேண்டாம்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "account-opening",
+      "bank_slug": "sample-public-bank-a",
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "sample-bank-a",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Sample Public Bank A — Open Savings Account (SAMPLE)",
+          "summary": "Verified bank-specific SAMPLE guide demonstrating how bank-specific details override common guidance.",
+          "questions_to_ask": "Does this branch offer instant passbook printing?\nWhat is the nomination confirmation process?"
+        },
+        "ta": {
+          "title": "Sample Public Bank A — சேமிப்புக் கணக்கு (மாதிரி)",
+          "summary": "சரிபார்க்கப்பட்ட வங்கி-சார்ந்த மாதிரி வழிகாட்டி. பொது வழிகாட்டலுக்கு மேல் இந்த விவரங்கள் முன்னுரிமை பெறும்.",
+          "questions_to_ask": "இந்தக் கிளையில் உடனடி பாஸ்புக் அச்சிடல் வசதி உள்ளதா?\nவாரிசு நியமன உறுதிப்படுத்தல் முறை என்ன?"
+        }
+      },
+      "documents": [
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 1 },
+        { "slug": "address-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "utility-bill-alt", "order": 2 },
+        { "slug": "passport-photos", "is_required": true, "copies_needed": 2, "alternative_slug": null, "order": 3 },
+        { "slug": "pan-or-form60", "is_required": true, "copies_needed": 1, "alternative_slug": null, "order": 4 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "before_bank",
+          "translations": {
+            "en": {
+              "title": "Pack Sample Bank A documents (SAMPLE)",
+              "instruction": "Keep ID proof, address proof, 2 photos, and PAN copy (or ask for Form 60).",
+              "recovery_advice": "Ask at the branch enquiry desk if digital KYC is available."
+            },
+            "ta": {
+              "title": "Sample Bank A ஆவணங்களை தயார் செய்யவும் (மாதிரி)",
+              "instruction": "அடையாள சான்று, முகவரி சான்று, 2 புகைப்படங்கள் மற்றும் PAN நகலை எடுத்து வைக்கவும் (அல்லது படிவம் 60 கேட்கவும்).",
+              "recovery_advice": "டிஜிட்டல் KYC வசதி உள்ளதா எனக் கிளை விசாரணை மையத்தில் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Ask for New Accounts desk (SAMPLE)",
+              "instruction": "At Sample Public Bank A, ask at the enquiry desk for the savings account form and submit your self-attested copies.",
+              "recovery_advice": "If unsure about counter numbers, always confirm at the enquiry desk."
+            },
+            "ta": {
+              "title": "புதிய கணக்கு மேசையைக் கேட்கவும் (மாதிரி)",
+              "instruction": "Sample Public Bank A கிளையில் விசாரணை மையத்தில் சேமிப்புக் கணக்கு படிவத்தைக் கேட்டு சுய கையொப்ப நகல்களை சமர்ப்பிக்கவும்.",
+              "recovery_advice": "கவுண்டர் எண் தெரியாவிட்டால் எப்போதும் விசாரணை மையத்தில் உறுதிப்படுத்தவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Take acknowledgement slip (SAMPLE)",
+              "instruction": "Collect your acknowledgement slip and keep all original ID cards safely.",
+              "recovery_advice": "Do not share OTP or PIN with anyone."
+            },
+            "ta": {
+              "title": "ஒப்புகை ரசீதைப் பெறவும் (மாதிரி)",
+              "instruction": "ஒப்புகை ரசீதைப் பெற்று அனைத்து அசல் ஆவணங்களையும் பாதுகாப்பாக திரும்ப எடுத்துக் கொள்ளவும்.",
+              "recovery_advice": "OTP அல்லது PIN எண்ணை யாரிடமும் பகிர வேண்டாம்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "kyc-update",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-kyc",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Update Your KYC (SAMPLE)",
+          "summary": "Common steps to re-verify your identity and address so your bank account remains active and safe.",
+          "questions_to_ask": "Has my address or name changed since my last KYC?\nCan I submit a self-declaration if nothing changed?\nWhen will the KYC update reflect on my account?\nShould I collect a stamped receipt?"
+        },
+        "ta": {
+          "title": "உங்கள் KYC புதுப்பித்தல் (மாதிரி)",
+          "summary": "உங்கள் வங்கிக் கணக்கு பாதுகாப்பாக செயல்பாட்டில் இருக்க அடையாளம் மற்றும் முகவரியை மீண்டும் சரிபார்க்கும் பொது வழிகள்.",
+          "questions_to_ask": "கடைசி KYC-க்கு பிறகு முகவரி அல்லது பெயர் மாறியுள்ளதா?\nஎதுவும் மாறவில்லை எனில் சுய அறிவிப்பு போதுமா?\nKYC புதுப்பிப்பு எப்போது முடிவடையும்?\nமுத்திரையிட்ட ரசீது வாங்க வேண்டுமா?"
+        }
+      },
+      "documents": [
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 1 },
+        { "slug": "address-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "utility-bill-alt", "order": 2 },
+        { "slug": "existing-passbook", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 3 },
+        { "slug": "passport-photos", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 4 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "before_bank",
+          "translations": {
+            "en": {
+              "title": "Carry ID, address proof, and passbook",
+              "instruction": "Pack original ID and address proof plus 1 clear photocopy of each. Bring your passbook if you have it.",
+              "recovery_advice": "If your address changed, carry proof showing the new address."
+            },
+            "ta": {
+              "title": "அடையாள சான்று, முகவரி சான்று, பாஸ்புக் எடுத்துச் செல்லவும்",
+              "instruction": "அசல் அடையாள மற்றும் முகவரி சான்றுகளுடன் ஒவ்வொன்றிற்கும் 1 தெளிவான நகலும் பாஸ்புக்கும் எடுத்துச் செல்லவும்.",
+              "recovery_advice": "முகவரி மாறியிருந்தால் புதிய முகவரி கொண்ட ஆவணத்தை எடுத்துச் செல்லவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Ask for the KYC update form",
+              "instruction": "Go to the enquiry desk and tell them you want to update KYC. If nothing changed, ask whether a simple self-declaration works.",
+              "recovery_advice": "Do not hand over OTPs or passwords to anyone promising fast KYC."
+            },
+            "ta": {
+              "title": "KYC புதுப்பிப்புப் படிவம் கேட்கவும்",
+              "instruction": "விசாரணை மையத்திற்கு சென்று KYC புதுப்பிக்க வேண்டும் என்று கூறவும். விவரம் மாறவில்லை என்றால் சுய அறிவிப்பு போதுமா எனக் கேட்கவும்.",
+              "recovery_advice": "விரைவான KYC தருவதாகக் கூறி OTP அல்லது கடவுச்சொல் கேட்பவர்களிடம் தர வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Fill details and sign copies",
+              "instruction": "Write your name and sign the form and photocopies. Confirm unclear boxes with bank staff before writing.",
+              "recovery_advice": "Ask staff to show which exact box needs your signature."
+            },
+            "ta": {
+              "title": "விவரங்களை நிரப்பி நகல்களில் கையொப்பமிடவும்",
+              "instruction": "உங்கள் பெயரை எழுதி படிவம் மற்றும் நகல்களில் கையொப்பமிடவும். புரியாத கட்டங்களை எழுதும் முன் ஊழியரிடம் கேட்கவும்.",
+              "recovery_advice": "எந்தக் கட்டத்தில் கையொப்பமிட வேண்டும் என்பதை ஊழியரிடம் கேட்டுக்கொள்ளவும்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Submit and take originals back",
+              "instruction": "Submit the form and copies at the assigned desk. Show originals for verification and put every original back in your folder.",
+              "recovery_advice": "Double-check you did not leave your ID card on the counter."
+            },
+            "ta": {
+              "title": "சமர்ப்பித்து அசல் ஆவணங்களைத் திரும்பப் பெறவும்",
+              "instruction": "குறிப்பிட்ட மேசையில் படிவத்தையும் நகல்களையும் கொடுக்கவும். அசல் ஆவணங்களைக் காட்டியபின் அனைத்தையும் திரும்ப எடுத்துக் கொள்ளவும்.",
+              "recovery_advice": "உங்கள் அடையாள அட்டையை கவுண்டரில் மறந்து விடவில்லை என்பதைச் சரிபார்க்கவும்."
+            }
+          }
+        },
+        {
+          "order": 5,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Ask for acknowledgement",
+              "instruction": "Request an acknowledgement slip or stamp showing you submitted KYC, and ask when your account will reflect the update.",
+              "recovery_advice": "If you receive a suspicious KYC SMS asking for OTP or links, contact your bank directly and report on 1930."
+            },
+            "ta": {
+              "title": "ஒப்புகை ரசீதைக் கேட்கவும்",
+              "instruction": "KYC சமர்ப்பித்ததற்கான ஒப்புகை ரசீது அல்லது முத்திரையைக் கேட்டு, எப்போது புதுப்பிக்கப்படும் எனத் தெரிந்து கொள்ளவும்.",
+              "recovery_advice": "OTP அல்லது இணைப்பைக் கேட்கும் சந்தேகத்திற்குரிய KYC குறுஞ்செய்தி வந்தால் வங்கியைத் தொடர்புகொண்டு 1930-ல் புகார் அளிக்கவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "kyc-update",
+      "bank_slug": "sample-public-bank-b",
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "sample-bank-b",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Sample Public Bank B — KYC Update (SAMPLE)",
+          "summary": "Verified bank-specific SAMPLE KYC guide showing override behaviour over common guidance.",
+          "questions_to_ask": "Does this branch accept re-KYC by self-declaration if details are unchanged?"
+        },
+        "ta": {
+          "title": "Sample Public Bank B — KYC புதுப்பிப்பு (மாதிரி)",
+          "summary": "சரிபார்க்கப்பட்ட வங்கி-சார்ந்த மாதிரி KYC வழிகாட்டி.",
+          "questions_to_ask": "விவரம் மாறவில்லையெனில் சுய அறிவிப்பு மூலம் மறு-KYC செய்யலாமா?"
+        }
+      },
+      "documents": [
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 1 },
+        { "slug": "existing-passbook", "is_required": true, "copies_needed": 1, "alternative_slug": null, "order": 2 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Visit enquiry desk for Sample Bank B KYC (SAMPLE)",
+              "instruction": "Show your passbook and ID copy and ask whether you need the re-KYC form.",
+              "recovery_advice": "Never share OTP or PIN."
+            },
+            "ta": {
+              "title": "Sample Bank B KYC விசாரணை மையம் (மாதிரி)",
+              "instruction": "பாஸ்புக் மற்றும் அடையாள அட்டை நகலைக் காட்டி மறு-KYC படிவம் தேவையா எனக் கேட்கவும்.",
+              "recovery_advice": "OTP அல்லது PIN பகிர வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Collect KYC receipt (SAMPLE)",
+              "instruction": "Collect a stamped acknowledgement slip before leaving.",
+              "recovery_advice": "Keep all original ID cards safely."
+            },
+            "ta": {
+              "title": "KYC ரசீதைப் பெறவும் (மாதிரி)",
+              "instruction": "வெளியேறும் முன் முத்திரையிட்ட ஒப்புகை ரசீதைப் பெறவும்.",
+              "recovery_advice": "அனைத்து அசல் அடையாள அட்டைகளையும் பாதுகாப்பாக வைக்கவும்."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

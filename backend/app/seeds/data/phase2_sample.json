@@ -1,0 +1,1097 @@
+{
+  "sources": [
+    {
+      "key": "rbi-services",
+      "title": "RBI Common Banking Services Guide (SAMPLE)",
+      "url": "https://www.rbi.org.in/",
+      "publisher": "Reserve Bank of India (SAMPLE Reference)",
+      "source_type": "rbi",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    },
+    {
+      "key": "rbi-cards",
+      "title": "RBI Card & ATM Safety Guide (SAMPLE)",
+      "url": "https://www.rbi.org.in/",
+      "publisher": "Reserve Bank of India (SAMPLE Reference)",
+      "source_type": "rbi",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true
+    }
+  ],
+  "documents": [
+    {
+      "slug": "deposit-withdraw-slip",
+      "icon_key": "file-text",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Deposit / Withdrawal Slip (at bank)",
+          "explanation": "Pick a free paper slip at the bank writing desk. Use a deposit slip to put money in, or a withdrawal slip to take money out.",
+          "missing_advice": "Ask at the enquiry desk where the free deposit or withdrawal slips are kept."
+        },
+        "ta": {
+          "name": "பணம் செலுத்தும் / எடுக்கும் சீட்டு (வங்கியில்)",
+          "explanation": "வங்கி எழுதும் மேசையில் இலவச சீட்டை எடுத்துக் கொள்ளுங்கள். பணம் போட செலுத்தும் சீட்டும், எடுக்க எடுக்கும் சீட்டும் பயன்படுத்தவும்.",
+          "missing_advice": "இலவச சீட்டுகள் எங்குள்ளன என விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "cheque-leaf",
+      "icon_key": "file-check",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Cheque Book (if withdrawing without slip)",
+          "explanation": "Some branches ask for a cheque leaf for larger cash withdrawals. Keep it ready if you have one.",
+          "missing_advice": "Ask at the enquiry desk whether a withdrawal slip with passbook is allowed for your amount."
+        },
+        "ta": {
+          "name": "காசோலை புத்தகம் (தேவைப்பட்டால்)",
+          "explanation": "பெரிய தொகை எடுக்க சில கிளைகள் காசோலை கேட்கலாம். இருந்தால் எடுத்துச் செல்லுங்கள்.",
+          "missing_advice": "உங்கள் தொகைக்கு பாஸ்புக்குடன் எடுக்கும் சீட்டு போதுமா என விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "old-atm-card",
+      "icon_key": "credit-card",
+      "source_key": "rbi-cards",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Old / Damaged ATM Card (if replacing)",
+          "explanation": "Only needed when replacing a damaged or expired card. Never share your PIN or CVV.",
+          "missing_advice": "If your card is lost or stolen, tell the enquiry desk immediately so it can be blocked through the official channel."
+        },
+        "ta": {
+          "name": "பழைய / சேதமடைந்த ATM அட்டை (மாற்றுவதற்கு)",
+          "explanation": "சேதமடைந்த அல்லது காலாவதியான அட்டையை மாற்றும்போது மட்டுமே தேவை. PIN அல்லது CVV பகிர வேண்டாம்.",
+          "missing_advice": "அட்டை தொலைந்திருந்தால் உடனடியாக விசாரணை மையத்தில் தெரிவித்து அதிகாரப்பூர்வ வழியில் நிறுத்தவும்."
+        }
+      }
+    },
+    {
+      "slug": "income-proof",
+      "icon_key": "badge-check",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "name": "Income Proof (for loan enquiry)",
+          "explanation": "Salary slip, pension slip, or other official income record if asking about loan eligibility.",
+          "missing_advice": "Ask the loan officer what income documents apply to your occupation or student loan type."
+        },
+        "ta": {
+          "name": "வருமானச் சான்று (கடன் விசாரணைக்கு)",
+          "explanation": "சம்பளச் சீட்டு, ஓய்வூதியச் சீட்டு அல்லது அதிகாரப்பூர்வ வருமான ஆவணம் (கடன் தகுதி அறிய).",
+          "missing_advice": "உங்கள் தொழில் அல்லது கல்விக் கடனுக்கு எந்த வருமான ஆவணம் தேவை எனக் கடன் அதிகாரியிடம் கேட்கவும்."
+        }
+      }
+    }
+  ],
+  "procedures": [
+    {
+      "service_slug": "deposit-withdraw",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-services",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Deposit or Withdraw Cash (SAMPLE)",
+          "summary": "Simple common steps to safely deposit money into your account or withdraw cash at a bank counter.",
+          "questions_to_ask": "Which slip should I use — deposit or withdrawal?\nDo I need my passbook for cash withdrawal?\nWhere is the cash counter?\nShould I count the cash before leaving the counter?"
+        },
+        "ta": {
+          "title": "பணம் செலுத்துதல் அல்லது எடுத்தல் (மாதிரி)",
+          "summary": "வங்கிக் கவுண்டரில் பாதுகாப்பாகப் பணம் போட அல்லது எடுக்க எளிய பொது வழிகள்.",
+          "questions_to_ask": "நான் எந்தச் சீட்டைப் பயன்படுத்த வேண்டும்?\nபணம் எடுக்க பாஸ்புக் தேவையா?\nபணம் கவுண்டர் எங்குள்ளது?\nகவுண்டரை விட்டு நகரும் முன் பணத்தை எண்ணிச் சரிபார்க்கலாமா?"
+        }
+      },
+      "documents": [
+        { "slug": "existing-passbook", "is_required": true, "copies_needed": 0, "alternative_slug": null, "order": 1 },
+        { "slug": "deposit-withdraw-slip", "is_required": true, "copies_needed": 1, "alternative_slug": null, "order": 2 },
+        { "slug": "photo-id-proof", "is_required": false, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 3 },
+        { "slug": "cheque-leaf", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 4 },
+        { "slug": "ballpoint-pen", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 5 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "before_bank",
+          "translations": {
+            "en": {
+              "title": "Pack your passbook and cash safely",
+              "instruction": "Keep your passbook inside a closed bag. If depositing cash, count and note the total at home before leaving.",
+              "recovery_advice": "If you forgot your passbook, ask at the enquiry desk whether a deposit slip alone works."
+            },
+            "ta": {
+              "title": "பாஸ்புக் மற்றும் பணத்தைப் பாதுகாப்பாக எடுத்து வைக்கவும்",
+              "instruction": "பாஸ்புக்கை பையில் பாதுகாப்பாக வைக்கவும். பணம் போடச் சென்றால் வீட்டிலேயே எண்ணி மொத்தத் தொகையை எழுதி வைக்கவும்.",
+              "recovery_advice": "பாஸ்புக்கை மறந்திருந்தால் செலுத்தும் சீட்டு மட்டும் போதுமா என விசாரணை மையத்தில் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Take the correct slip",
+              "instruction": "Ask at the enquiry desk for a cash deposit slip or withdrawal slip. Check that it matches your need before writing.",
+              "recovery_advice": "Do not hand cash or blank signed slips to strangers."
+            },
+            "ta": {
+              "title": "சரியான சீட்டை எடுக்கவும்",
+              "instruction": "விசாரணை மையத்தில் பணம் செலுத்தும் அல்லது எடுக்கும் சீட்டைக் கேட்கவும். எழுதும் முன் சரியான சீட்டா எனப் பார்க்கவும்.",
+              "recovery_advice": "அறிமுகமில்லாதவர்களிடம் பணம் அல்லது கையொப்பமிட்ட வெற்றுச் சீட்டைத் தர வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Fill the slip clearly",
+              "instruction": "Write today's date, your account name, and the amount in both numbers and words. Confirm unclear boxes with staff.",
+              "recovery_advice": "Use our Form Guide to check each box one at a time."
+            },
+            "ta": {
+              "title": "சீட்டைத் தெளிவாக நிரப்பவும்",
+              "instruction": "இன்றைய தேதி, பெயர் மற்றும் தொகையை எண்களிலும் எழுத்துக்களிலும் எழுதவும். புரியாத கட்டங்களை ஊழியரிடம் கேட்கவும்.",
+              "recovery_advice": "படிவ வழிகாட்டியில் ஒவ்வொரு கட்டத்தையும் ஒன்றன்பின் ஒன்றாகப் பாருங்கள்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Wait for your turn at the counter",
+              "instruction": "Take a token if used. Hand the slip and passbook (and cash for deposit) directly to the bank staff at the counter.",
+              "recovery_advice": "If you cannot hear your token number, ask at the enquiry desk to help watch the display."
+            },
+            "ta": {
+              "title": "கவுண்டரில் உங்கள் முறைக்குக் காத்திருக்கவும்",
+              "instruction": "டோக்கன் இருந்தால் எடுத்துக் கொள்ளவும். சீட்டையும் பாஸ்புக்கையும் (பணம் செலுத்த பணத்தையும்) நேரடியாகக் கவுண்டர் ஊழியரிடம் கொடுக்கவும்.",
+              "recovery_advice": "டோக்கன் எண் கேட்காவிட்டால் விசாரணை மையத்தில் உதவிக் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 5,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Check cash and keep your receipt",
+              "instruction": "If depositing, collect your stamped counterfoil receipt. If withdrawing, count your cash carefully before stepping away.",
+              "recovery_advice": "Report any mismatch to the counter staff immediately before leaving."
+            },
+            "ta": {
+              "title": "பணத்தையும் ரசீதையும் சரிபார்க்கவும்",
+              "instruction": "பணம் செலுத்தினால் முத்திரையிட்ட ரசீதைப் பெறவும். பணம் எடுத்தால் கவுண்டரை விட்டு நகரும் முன் எண்ணிச் சரிபார்க்கவும்.",
+              "recovery_advice": "வேறுபாடு இருந்தால் வெளியேறும் முன் உடனே ஊழியரிடம் தெரிவிக்கவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "passbook",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-services",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Update or Get a Passbook (SAMPLE)",
+          "summary": "Common steps to print new entries in your passbook or ask for a replacement passbook.",
+          "questions_to_ask": "Is there a self-service passbook printing machine here?\nMy passbook is full — how do I get a continuation book?\nHow long does a replacement passbook take?"
+        },
+        "ta": {
+          "title": "பாஸ்புக் புதுப்பித்தல் அல்லது பெறுதல் (மாதிரி)",
+          "summary": "உங்கள் பாஸ்புக்கில் புதிய பதிவுகளை அச்சிட அல்லது புதிய பாஸ்புக் கேட்க எளிய வழிகள்.",
+          "questions_to_ask": "இங்கே பாஸ்புக் அச்சிடும் இயந்திரம் உள்ளதா?\nபாஸ்புக் நிறைந்துவிட்டது — புதிய புத்தகம் எப்படி பெறுவது?\nமாற்று பாஸ்புக் கிடைக்க எவ்வளவு நேரம் ஆகும்?"
+        }
+      },
+      "documents": [
+        { "slug": "existing-passbook", "is_required": true, "copies_needed": 0, "alternative_slug": null, "order": 1 },
+        { "slug": "photo-id-proof", "is_required": false, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 2 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Check whether to use the kiosk or desk",
+              "instruction": "Ask at the enquiry desk whether your branch uses a passbook printer machine or a staff counter.",
+              "recovery_advice": "If the machine shows an error or your barcode is faded, go to the enquiry desk for help."
+            },
+            "ta": {
+              "title": "இயந்திரமா அல்லது மேசையா எனக் கேட்கவும்",
+              "instruction": "உங்கள் கிளையில் பாஸ்புக் அச்சிடும் இயந்திரமா அல்லது கவுண்டரா என விசாரணை மையத்தில் கேட்கவும்.",
+              "recovery_advice": "இயந்திரம் வேலை செய்யவில்லையெனில் விசாரணை மையத்தில் உதவி கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Print or submit your passbook",
+              "instruction": "Open to the next blank page and hand it to staff (or place it gently in the printer slot if instructed).",
+              "recovery_advice": "If your passbook is full or lost, bring Photo ID and ask staff for a new passbook request."
+            },
+            "ta": {
+              "title": "பாஸ்புக்கை அச்சிடவும் அல்லது கொடுக்கவும்",
+              "instruction": "அடுத்த வெற்றுப் பக்கத்தைத் திறந்து ஊழியரிடம் கொடுக்கவும் (அல்லது இயந்திரத்தில் வைக்கவும்).",
+              "recovery_advice": "பாஸ்புக் நிறைந்திருந்தால் அல்லது தொலைந்திருந்தால் அடையாள அட்டையுடன் புதிய புத்தகம் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Verify entries and keep it safe",
+              "instruction": "Check that the latest date and balance printed clearly. Put your passbook back in your folder before leaving.",
+              "recovery_advice": "If you spot an entry you do not recognise, ask the bank officer immediately."
+            },
+            "ta": {
+              "title": "பதிவுகளைச் சரிபார்த்து பாதுகாப்பாக வைக்கவும்",
+              "instruction": "சமீபத்திய தேதியும் இருப்பும் தெளிவாக அச்சிடப்பட்டுள்ளதா எனச் சரிபார்த்து பாஸ்புக்கை பையில் வைக்கவும்.",
+              "recovery_advice": "அறியாத பதிவு இருந்தால் உடனே வங்கி அதிகாரியிடம் கேட்கவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "atm-card",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-cards",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "ATM / Debit Card Help (SAMPLE)",
+          "summary": "Common steps to apply for, replace, or safely handle a debit card. Never share your PIN, CVV, or OTP.",
+          "questions_to_ask": "What is the form for a new or replacement debit card?\nAre there any annual charges for this card? (Confirm at branch)\nHow do I block a lost card immediately using the official helpline?"
+        },
+        "ta": {
+          "title": "ATM / டெபிட் அட்டை உதவி (மாதிரி)",
+          "summary": "புதிய டெபிட் அட்டை விண்ணப்பிக்க, மாற்ற அல்லது பாதுகாப்பாகப் பயன்படுத்த எளிய வழிகள். PIN, CVV, OTP பகிர வேண்டாம்.",
+          "questions_to_ask": "புதிய அல்லது மாற்று டெபிட் அட்டைப் படிவம் எது?\nஆண்டுக் கட்டணம் உள்ளதா? (கிளையில் உறுதிப்படுத்தவும்)\nதொலைந்த அட்டையை அதிகாரப்பூர்வ உதவி எண்ணில் எப்படி நிறுத்துவது?"
+        }
+      },
+      "documents": [
+        { "slug": "existing-passbook", "is_required": true, "copies_needed": 0, "alternative_slug": null, "order": 1 },
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 2 },
+        { "slug": "old-atm-card", "is_required": false, "copies_needed": 0, "alternative_slug": null, "order": 3 },
+        { "slug": "ballpoint-pen", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 4 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "before_bank",
+          "translations": {
+            "en": {
+              "title": "Protect your card secrets",
+              "instruction": "Never write your PIN on the card or paper. Bring your passbook and Photo ID copy.",
+              "recovery_advice": "If your card is stolen or misused, call your bank's official helpline right away and report fraud on 1930."
+            },
+            "ta": {
+              "title": "அட்டை ரகசியங்களைப் பாதுகாக்கவும்",
+              "instruction": "உங்கள் PIN எண்ணை அட்டையிலோ காகிதத்திலோ எழுத வேண்டாம். பாஸ்புக் மற்றும் அடையாள அட்டை நகலை எடுத்துச் செல்லுங்கள்.",
+              "recovery_advice": "அட்டை திருடப்பட்டால் உடனே வங்கியின் அதிகாரப்பூர்வ உதவி எண்ணை அழைத்து 1930-ல் புகார் அளிக்கவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Ask for the Debit Card request form",
+              "instruction": "Tell the enquiry desk whether you need a new card, a replacement card, or to block a missing card.",
+              "recovery_advice": "Confirm whether any fee applies before submitting — never rely on guesswork."
+            },
+            "ta": {
+              "title": "டெபிட் அட்டை விண்ணப்பப் படிவம் கேட்கவும்",
+              "instruction": "புதிய அட்டை, மாற்று அட்டை அல்லது தொலைந்த அட்டை நிறுத்தம் — எது தேவை என்பதை விசாரணை மையத்தில் கூறவும்.",
+              "recovery_advice": "சமர்ப்பிக்கும் முன் கட்டணம் உள்ளதா என ஊழியரிடம் உறுதிப்படுத்தவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Fill the request form and submit",
+              "instruction": "Complete the requested fields carefully, show your original ID if asked, and submit to the assigned officer.",
+              "recovery_advice": "Use the Form Guide for step-by-step help with common fields."
+            },
+            "ta": {
+              "title": "விண்ணப்பப் படிவத்தை நிரப்பிச் சமர்ப்பிக்கவும்",
+              "instruction": "கேட்ட விவரங்களைத் தெளிவாக நிரப்பி, தேவைப்பட்டால் அசல் அடையாள அட்டையைக் காட்டி அதிகாரியிடம் சமர்ப்பிக்கவும்.",
+              "recovery_advice": "படிவக் கட்டங்களைப் புரிந்து கொள்ள படிவ வழிகாட்டியைப் பாருங்கள்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Collect receipt and confirm delivery",
+              "instruction": "Ask when and where your card will arrive (home address or branch) and keep your acknowledgement slip safe.",
+              "recovery_advice": "When setting your PIN later, do it yourself on the official ATM or app — never tell anyone."
+            },
+            "ta": {
+              "title": "ரசீதைப் பெற்று அட்டை வரும் தேதியை உறுதிப்படுத்தவும்",
+              "instruction": "அட்டை எப்போது, எங்கு வரும் (வீட்டு முகவரி அல்லது கிளை) எனக் கேட்டு ஒப்புகை ரசீதைப் பாதுகாப்பாக வைக்கவும்.",
+              "recovery_advice": "PIN அமைக்கும்போது நீங்களே அதிகாரப்பூர்வ ATM அல்லது செயலியில் செய்யுங்கள் — யாரிடமும் கூற வேண்டாம்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "service_slug": "loans-other",
+      "bank_slug": null,
+      "customer_type": "general",
+      "version": 1,
+      "status": "verified",
+      "source_key": "rbi-services",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Loans & Other Services Enquiry (SAMPLE)",
+          "summary": "Common checklist for your first visit to enquire about loans, nomination, or account changes. Bank approval rules vary.",
+          "questions_to_ask": "What exact documents are needed for this loan or service?\nWhat are the official interest rate, fees, and repayment terms in writing?\nCan I take a checklist home before deciding?"
+        },
+        "ta": {
+          "title": "கடன்கள் & பிற சேவைகள் விசாரணை (மாதிரி)",
+          "summary": "கடன், வாரிசு நியமனம் அல்லது கணக்கு மாற்றம் குறித்து விசாரிக்க முதல் வருகைக்கான பொதுப் பட்டியல். வங்கி விதிகள் மாறுபடும்.",
+          "questions_to_ask": "இந்தக் கடன் அல்லது சேவைக்கு சரியாக என்ன ஆவணங்கள் தேவை?\nவட்டி விகிதம், கட்டணம் மற்றும் திருப்பிச் செலுத்தும் விதிகளை எழுத்துப்பூர்வமாகப் பெறலாமா?\nமுடிவெடுக்கும் முன் பட்டியலை வீட்டிற்கு எடுத்துச் செல்லலாமா?"
+        }
+      },
+      "documents": [
+        { "slug": "photo-id-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "voter-id-alt", "order": 1 },
+        { "slug": "address-proof", "is_required": true, "copies_needed": 1, "alternative_slug": "utility-bill-alt", "order": 2 },
+        { "slug": "income-proof", "is_required": false, "copies_needed": 1, "alternative_slug": null, "order": 3 },
+        { "slug": "existing-passbook", "is_required": false, "copies_needed": 0, "alternative_slug": null, "order": 4 }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Ask for the Loans or Services officer",
+              "instruction": "Tell the enquiry desk which topic you want to enquire about (education loan, personal loan, nomination, or mobile change).",
+              "recovery_advice": "Never pay agents or middlemen who promise guaranteed loan approval."
+            },
+            "ta": {
+              "title": "கடன் அல்லது சேவை அதிகாரியைக் கேட்கவும்",
+              "instruction": "எந்தச் சேவை குறித்து விசாரிக்கிறீர்கள் (கல்விக் கடன், தனிநபர் கடன், வாரிசு நியமனம்) என்பதை விசாரணை மையத்தில் கூறவும்.",
+              "recovery_advice": "கடன் வாங்கித் தருவதாகக் கூறும் இடைத்தரகர்களுக்குப் பணம் தர வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "stage": "inside_bank",
+          "translations": {
+            "en": {
+              "title": "Request official printed details",
+              "instruction": "Ask for the official document list, written interest/fee sheet, and timeline. Take time to read with family if helpful.",
+              "recovery_advice": "Do not sign blank papers or papers you have not understood."
+            },
+            "ta": {
+              "title": "அதிகாரப்பூர்வ அச்சிடப்பட்ட விவரங்களைக் கேட்கவும்",
+              "instruction": "தேவையான ஆவணப் பட்டியல், வட்டி மற்றும் கட்டண விவரங்களை எழுத்துப்பூர்வமாகக் கேளுங்கள். குடும்பத்தினருடன் கலந்து படிக்கலாம்.",
+              "recovery_advice": "வெற்றுத் தாள்களிலோ புரியாத ஆவணங்களிலோ கையொப்பமிட வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "stage": "follow_up",
+          "translations": {
+            "en": {
+              "title": "Save your notes and next visit date",
+              "instruction": "Write down the officer's desk name, required documents, and branch phone number from the official pamphlet.",
+              "recovery_advice": "Remember: the bank's official decision is final and Bank Saathi AI never approves loans."
+            },
+            "ta": {
+              "title": "குறிப்புகளையும் அடுத்த வருகைத் தேதியையும் சேமிக்கவும்",
+              "instruction": "தேவையான ஆவணங்கள் மற்றும் அதிகாரப்பூர்வ கிளை எண்ணைக் குறித்து வைத்துக் கொள்ளுங்கள்.",
+              "recovery_advice": "வங்கியின் முடிவே இறுதியானது; Bank Saathi AI கடனை அங்கீகரிப்பதில்லை."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "slug": "savings-account-common-form",
+      "service_slug": "account-opening",
+      "source_key": "rbi-basic",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Account Opening Form Guide (SAMPLE)",
+          "subtitle": "Learn one box at a time. Do not type your real details here — write directly on your paper form."
+        },
+        "ta": {
+          "title": "கணக்கு தொடங்கும் படிவ வழிகாட்டி (மாதிரி)",
+          "subtitle": "ஒவ்வொரு கட்டமாக அறிந்து கொள்ளுங்கள். உங்கள் உண்மையான விவரங்களை இங்கே தட்டச்சு செய்ய வேண்டாம் — காகிதப் படிவத்தில் எழுதுங்கள்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "full_name",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Full Name",
+              "paper_box_label": "1. FULL NAME (IN CAPITAL LETTERS)",
+              "explanation": "Write your full name in CAPITAL letters exactly as printed on your ID proof. Leave one blank box between words."
+            },
+            "ta": {
+              "label": "1. முழுப் பெயர்",
+              "paper_box_label": "1. FULL NAME (பெரிய எழுத்துகளில்)",
+              "explanation": "அடையாள அட்டையில் உள்ளபடியே உங்கள் முழுப் பெயரை ஆங்கிலப் பெரிய எழுத்துகளில் எழுதவும். சொற்களுக்கு இடையில் ஒரு கட்டம் விடவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "date_of_birth",
+          "example_value": "15 / 08 / 1990",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "2. Date of Birth",
+              "paper_box_label": "2. DATE OF BIRTH [ DD / MM / YYYY ]",
+              "explanation": "Write the day first, then month, then 4-digit year, matching your ID proof."
+            },
+            "ta": {
+              "label": "2. பிறந்த தேதி",
+              "paper_box_label": "2. DATE OF BIRTH [ DD / MM / YYYY ]",
+              "explanation": "அடையாள அட்டையில் உள்ளபடி முதலில் நாள், பிறகு மாதம், பிறகு 4 இலக்க ஆண்டு எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "mobile_number",
+          "example_value": "90000 00000 (SAMPLE)",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "3. Mobile Number",
+              "paper_box_label": "3. MOBILE NUMBER [ 10 DIGITS ]",
+              "explanation": "Write the active phone number you use regularly so the bank can send official messages. Never share OTPs."
+            },
+            "ta": {
+              "label": "3. கைபேசி எண்",
+              "paper_box_label": "3. MOBILE NUMBER [ 10 இலக்கங்கள் ]",
+              "explanation": "நீங்கள் பயன்படுத்தும் கைபேசி எண்ணை எழுதவும். வங்கித் தகவல்கள் இதற்கு வரும். OTP எண்ணை யாரிடமும் பகிர வேண்டாம்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "field_key": "address",
+          "example_value": "12 MAIN ROAD, SAMPLE TOWN",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "4. Current Address & PIN Code",
+              "paper_box_label": "4. ADDRESS & PIN CODE",
+              "explanation": "Write your current home address clearly, including house number, street, town/city, and 6-digit area PIN code."
+            },
+            "ta": {
+              "label": "4. தற்போதைய முகவரி & அஞ்சல் குறியீடு",
+              "paper_box_label": "4. ADDRESS & PIN CODE",
+              "explanation": "வீட்டு எண், தெரு, ஊர் மற்றும் 6 இலக்க அஞ்சல் குறியீட்டுடன் உங்கள் தற்போதைய முகவரியை எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 5,
+          "field_key": "nomination_signature",
+          "example_value": "Confirm box with staff",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "5. Nomination & Signature",
+              "paper_box_label": "5. NOMINATION / SIGNATURE",
+              "explanation": "Add a trusted family member as nominee if you wish. Leave unclear declaration boxes blank and ask bank staff where to sign."
+            },
+            "ta": {
+              "label": "5. வாரிசு நியமனம் & கையொப்பம்",
+              "paper_box_label": "5. NOMINATION / SIGNATURE",
+              "explanation": "விருப்பப்பட்டால் நம்பிக்கையான குடும்ப உறுப்பினர் பெயரை சேர்க்கவும். எங்கு கையொப்பமிட வேண்டும் என்பதை ஊழியரிடம் கேட்டுக்கொள்ளவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cash-slip-common-form",
+      "service_slug": "deposit-withdraw",
+      "source_key": "rbi-services",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Cash Deposit / Withdrawal Slip Guide (SAMPLE)",
+          "subtitle": "Fictional example only. Write your real details on the paper slip at the bank."
+        },
+        "ta": {
+          "title": "பணம் செலுத்தும் / எடுக்கும் சீட்டு வழிகாட்டி (மாதிரி)",
+          "subtitle": "கற்பனை உதாரணம் மட்டுமே. வங்கியில் உள்ள காகிதச் சீட்டில் உங்கள் விவரங்களை எழுதவும்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "slip_date",
+          "example_value": "24 / 12 / 2026",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Today's Date",
+              "paper_box_label": "1. DATE [ DD / MM / YYYY ]",
+              "explanation": "Write the date you are visiting the bank."
+            },
+            "ta": {
+              "label": "1. இன்றைய தேதி",
+              "paper_box_label": "1. DATE [ DD / MM / YYYY ]",
+              "explanation": "நீங்கள் வங்கிக்குச் செல்லும் இன்றைய தேதியை எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "account_holder_name",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "2. Name on Account",
+              "paper_box_label": "2. ACCOUNT HOLDER NAME",
+              "explanation": "Write your name clearly as printed on the front page of your passbook."
+            },
+            "ta": {
+              "label": "2. கணக்கு வைத்திருப்பவர் பெயர்",
+              "paper_box_label": "2. ACCOUNT HOLDER NAME",
+              "explanation": "பாஸ்புக் முதல் பக்கத்தில் உள்ளபடியே உங்கள் பெயரைத் தெளிவாக எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "amount_words_numbers",
+          "example_value": "Rs. 500 /-  (Five Hundred Only)",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "3. Amount in Numbers & Words",
+              "paper_box_label": "3. AMOUNT (RS. & WORDS)",
+              "explanation": "Write the amount carefully in both digits and words, then add \"Only\" at the end."
+            },
+            "ta": {
+              "label": "3. தொகை (எண் மற்றும் எழுத்துகளில்)",
+              "paper_box_label": "3. AMOUNT (ரூ. & எழுத்து)",
+              "explanation": "தொகையை எண்களிலும் எழுத்துக்களிலும் தெளிவாக எழுதி முடிவில் \"மட்டும்\" எனச் சேர்க்கவும்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "field_key": "account_and_sign",
+          "example_value": "Write from passbook on paper slip",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "4. Account Number & Signature",
+              "paper_box_label": "4. ACCOUNT NO. & SIGNATURE",
+              "explanation": "Copy your account number directly from your passbook onto the paper slip (never type it into this website). Sign inside the signature box."
+            },
+            "ta": {
+              "label": "4. கணக்கு எண் & கையொப்பம்",
+              "paper_box_label": "4. ACCOUNT NO. & SIGNATURE",
+              "explanation": "பாஸ்புக்கில் உள்ள கணக்கு எண்ணை காகிதச் சீட்டில் மட்டும் எழுதவும் (இணையதளத்தில் வேண்டாம்). கையொப்ப கட்டத்தில் கையொப்பமிடவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kyc-common-form",
+      "service_slug": "kyc-update",
+      "source_key": "rbi-kyc",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "KYC Update Form Guide (SAMPLE)",
+          "subtitle": "Common fields found on re-KYC forms. Always confirm the exact form with your branch."
+        },
+        "ta": {
+          "title": "KYC புதுப்பிப்பு படிவ வழிகாட்டி (மாதிரி)",
+          "subtitle": "மறு-KYC படிவங்களில் காணப்படும் பொதுக் கட்டங்கள். கிளையில் படிவத்தை உறுதிப்படுத்தவும்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "full_name",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Customer Name",
+              "paper_box_label": "1. CUSTOMER NAME",
+              "explanation": "Write your name exactly as printed on your bank passbook and ID card."
+            },
+            "ta": {
+              "label": "1. வாடிக்கையாளர் பெயர்",
+              "paper_box_label": "1. CUSTOMER NAME",
+              "explanation": "பாஸ்புக் மற்றும் அடையாள அட்டையில் உள்ளபடியே உங்கள் பெயரை எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "change_checkbox",
+          "example_value": "Tick Yes or No",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "2. Has Your Address Changed?",
+              "paper_box_label": "2. ANY CHANGE IN ADDRESS? [ ] YES  [ ] NO",
+              "explanation": "Tick \"No\" if your address is the same as before. Ask staff which box to tick if unsure."
+            },
+            "ta": {
+              "label": "2. உங்கள் முகவரி மாறியுள்ளதா?",
+              "paper_box_label": "2. முகவரி மாற்றம்? [ ] ஆம்  [ ] இல்லை",
+              "explanation": "முகவரி மாறவில்லை எனில் \"இல்லை\" எனக் குறிக்கவும். சந்தேகம் இருந்தால் ஊழியரிடம் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "id_type",
+          "example_value": "Tick attached ID type (e.g. Voter ID)",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "3. Document Attached",
+              "paper_box_label": "3. ID / ADDRESS PROOF ATTACHED",
+              "explanation": "Tick the official ID/address proof photocopy you are attaching. Never share OTPs."
+            },
+            "ta": {
+              "label": "3. இணைத்துள்ள ஆவணம்",
+              "paper_box_label": "3. இணைத்த அடையாள/முகவரி சான்று",
+              "explanation": "நீங்கள் இணைக்கும் அதிகாரப்பூர்வ ஆவண நகலின் வகையைக் குறிக்கவும்."
+            }
+          }
+        },
+        {
+          "order": 4,
+          "field_key": "signature_date",
+          "example_value": "Sign + Date on paper form",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "4. Signature & Date",
+              "paper_box_label": "4. SIGNATURE & DATE",
+              "explanation": "Sign and write today's date inside the box after checking with bank staff."
+            },
+            "ta": {
+              "label": "4. கையொப்பம் & தேதி",
+              "paper_box_label": "4. SIGNATURE & DATE",
+              "explanation": "வங்கி ஊழியரிடம் உறுதி செய்தபின் கட்டத்தில் கையொப்பமிட்டு இன்றைய தேதியை எழுதவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "atm-request-common-form",
+      "service_slug": "atm-card",
+      "source_key": "rbi-cards",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "ATM / Debit Card Form Guide (SAMPLE)",
+          "subtitle": "Common request boxes only. Never enter PIN or CVV on any website."
+        },
+        "ta": {
+          "title": "ATM / டெபிட் அட்டை படிவ வழிகாட்டி (மாதிரி)",
+          "subtitle": "பொதுக் கட்டங்கள் மட்டுமே. PIN அல்லது CVV எண்ணை எந்த இணையதளத்திலும் உள்ளிட வேண்டாம்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "name_on_card",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Name to Print on Card",
+              "paper_box_label": "1. NAME ON CARD (CAPITAL LETTERS)",
+              "explanation": "Write the short name you want printed on the card in CAPITAL letters."
+            },
+            "ta": {
+              "label": "1. அட்டையில் அச்சிட வேண்டிய பெயர்",
+              "paper_box_label": "1. NAME ON CARD (பெரிய எழுத்துகளில்)",
+              "explanation": "அட்டையில் வர வேண்டிய பெயரை ஆங்கிலப் பெரிய எழுத்துகளில் எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "request_type",
+          "example_value": "New Card / Replacement",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "2. Request Type",
+              "paper_box_label": "2. [ ] NEW CARD  [ ] REPLACEMENT",
+              "explanation": "Tick whether you want a first-time card or a replacement. Confirm any fees with staff."
+            },
+            "ta": {
+              "label": "2. விண்ணப்ப வகை",
+              "paper_box_label": "2. [ ] புதிய அட்டை  [ ] மாற்று அட்டை",
+              "explanation": "புதிய அட்டையா அல்லது மாற்று அட்டையா எனக் குறிக்கவும். கட்டணம் உள்ளதா என ஊழியரிடம் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "delivery_option",
+          "example_value": "Ask staff: Home or Branch",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "3. Card Delivery Address",
+              "paper_box_label": "3. DELIVERY: BRANCH / HOME",
+              "explanation": "Confirm whether the card will be sent to your registered home address or collected at the branch."
+            },
+            "ta": {
+              "label": "3. அட்டை பெறும் இடம்",
+              "paper_box_label": "3. கிளை / வீட்டு முகவரி",
+              "explanation": "அட்டை வீட்டு முகவரிக்கு வருமா அல்லது கிளையில் வாங்க வேண்டுமா என ஊழியரிடம் உறுதிப்படுத்தவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "passbook-request-common-form",
+      "service_slug": "passbook",
+      "source_key": "rbi-services",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Passbook Request / Replacement Guide (SAMPLE)",
+          "subtitle": "Common fields when asking for a new or continuation passbook. Write on paper at the branch."
+        },
+        "ta": {
+          "title": "பாஸ்புக் விண்ணப்ப வழிகாட்டி (மாதிரி)",
+          "subtitle": "புதிய அல்லது மாற்று பாஸ்புக் கேட்கும்போது வரும் பொதுக் கட்டங்கள்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "holder_name",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Account Holder Name",
+              "paper_box_label": "1. NAME ON PASSBOOK",
+              "explanation": "Write your name clearly as printed on your ID proof or old passbook."
+            },
+            "ta": {
+              "label": "1. கணக்கு வைத்திருப்பவர் பெயர்",
+              "paper_box_label": "1. பாஸ்புக்கில் உள்ள பெயர்",
+              "explanation": "பழைய பாஸ்புக் அல்லது அடையாள அட்டையில் உள்ளபடியே உங்கள் பெயரை எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "reason",
+          "example_value": "Passbook Full / Lost",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "2. Reason for Request",
+              "paper_box_label": "2. [ ] CONTINUATION  [ ] LOST / DAMAGED",
+              "explanation": "Tick whether your passbook pages are full or your old passbook is damaged/lost. Confirm any charges with staff."
+            },
+            "ta": {
+              "label": "2. விண்ணப்பக் காரணம்",
+              "paper_box_label": "2. [ ] நிறைந்துவிட்டது  [ ] தொலைந்தது",
+              "explanation": "பாஸ்புக் நிறைந்துவிட்டதா அல்லது தொலைந்துவிட்டதா எனக் குறிக்கவும். கட்டணம் உள்ளதா எனக் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "signature_date",
+          "example_value": "Sign + Date on paper form",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "3. Signature & Date",
+              "paper_box_label": "3. SIGNATURE & DATE",
+              "explanation": "Sign and write today's date inside the box after checking with bank staff."
+            },
+            "ta": {
+              "label": "3. கையொப்பம் & தேதி",
+              "paper_box_label": "3. SIGNATURE & DATE",
+              "explanation": "ஊழியரிடம் உறுதி செய்தபின் கையொப்பமிட்டு இன்றைய தேதியை எழுதவும்."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "loan-enquiry-common-form",
+      "service_slug": "loans-other",
+      "source_key": "rbi-services",
+      "version": 1,
+      "status": "verified",
+      "last_checked_at": "2026-12-24",
+      "review_due_at": "2027-06-24",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "title": "Loan Enquiry Sheet Guide (SAMPLE)",
+          "subtitle": "Common details the loan officer may ask about. Do not sign papers you have not understood."
+        },
+        "ta": {
+          "title": "கடன் விசாரணை படிவ வழிகாட்டி (மாதிரி)",
+          "subtitle": "கடன் அதிகாரி கேட்கக்கூடிய பொது விவரங்கள். புரியாத ஆவணங்களில் கையொப்பமிட வேண்டாம்."
+        }
+      },
+      "fields": [
+        {
+          "order": 1,
+          "field_key": "applicant_name",
+          "example_value": "RAJU KUMAR",
+          "confirm_with_staff": false,
+          "translations": {
+            "en": {
+              "label": "1. Applicant Name",
+              "paper_box_label": "1. APPLICANT FULL NAME",
+              "explanation": "Write your full name exactly as on your official ID proof."
+            },
+            "ta": {
+              "label": "1. விண்ணப்பதாரர் பெயர்",
+              "paper_box_label": "1. APPLICANT FULL NAME",
+              "explanation": "அடையாள அட்டையில் உள்ளபடி உங்கள் முழுப் பெயரை எழுதவும்."
+            }
+          }
+        },
+        {
+          "order": 2,
+          "field_key": "loan_purpose",
+          "example_value": "Education / Home / Personal",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "2. Loan Purpose",
+              "paper_box_label": "2. PURPOSE OF LOAN",
+              "explanation": "State simply why you are enquiring (for example education loan or home repair). Ask staff for the official document checklist."
+            },
+            "ta": {
+              "label": "2. கடன் நோக்கம்",
+              "paper_box_label": "2. கடன் நோக்கம்",
+              "explanation": "கல்வி, வீடு அல்லது தனிநபர் — எதற்காகக் கேட்கிறீர்கள் என்பதை எழுதவும். அதிகாரப்பூர்வ ஆவணப் பட்டியலைக் கேட்கவும்."
+            }
+          }
+        },
+        {
+          "order": 3,
+          "field_key": "amount_and_terms",
+          "example_value": "Ask officer for written fee/interest sheet",
+          "confirm_with_staff": true,
+          "translations": {
+            "en": {
+              "label": "3. Amount & Written Terms",
+              "paper_box_label": "3. ESTIMATED AMOUNT & TENURE",
+              "explanation": "Confirm the approximate amount and repayment period with the loan officer and request written interest and fee details."
+            },
+            "ta": {
+              "label": "3. தொகை & எழுத்துப்பூர்வ விதிகள்",
+              "paper_box_label": "3. தொகை & திருப்பிச் செலுத்தும் காலம்",
+              "explanation": "தொகை மற்றும் திருப்பிச் செலுத்தும் காலத்தை அதிகாரியிடம் கேட்டு வட்டி மற்றும் கட்டண விவரங்களை எழுத்துப்பூர்வமாகப் பெறுங்கள்."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "staff_phrases": [
+    {
+      "slug": "take-a-token",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "Take a token",
+          "simple_meaning": "Get a numbered paper slip from the token machine or desk, sit down, and wait until your number is called.",
+          "next_step": "Ask at the enquiry desk where the token machine is."
+        },
+        "ta": {
+          "phrase": "டோக்கன் எடுங்கள்",
+          "simple_meaning": "டோக்கன் இயந்திரம் அல்லது மேசையில் எண் சீட்டை எடுத்து, உங்கள் எண் அழைக்கப்படும் வரை அமர்ந்து காத்திருக்கவும்.",
+          "next_step": "டோக்கன் இயந்திரம் எங்குள்ளது என விசாரணை மையத்தில் கேட்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "come-after-lunch",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "Come after lunch",
+          "simple_meaning": "The staff member is on lunch break or the desk opens later. Ask what exact time to return.",
+          "next_step": "Ask politely: \"At what time should I come back?\" and keep your documents safe."
+        },
+        "ta": {
+          "phrase": "மதிய உணவிற்குப் பிறகு வாருங்கள்",
+          "simple_meaning": "ஊழியர் உணவு இடைவேளையில் உள்ளார் அல்லது மேசை பிறகு திறக்கும். சரியாக எந்த மணிக்கு வர வேண்டும் எனக் கேளுங்கள்.",
+          "next_step": "\"நான் எத்தனை மணிக்கு திரும்ப வர வேண்டும்?\" எனக் கேட்டு ஆவணங்களைப் பாதுகாப்பாக வைக்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "kyc-pending",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "KYC pending",
+          "simple_meaning": "The bank needs to re-check your identity and address using official documents before completing your service.",
+          "next_step": "Open the Update KYC checklist to confirm what ID and address proofs to carry."
+        },
+        "ta": {
+          "phrase": "KYC நிலுவையில் உள்ளது",
+          "simple_meaning": "உங்கள் சேவையை முடிக்க வங்கி உங்கள் அடையாளம் மற்றும் முகவரியை அதிகாரப்பூர்வ ஆவணங்களால் மீண்டும் சரிபார்க்க வேண்டும்.",
+          "next_step": "KYC புதுப்பிப்பு பட்டியலைத் திறந்து தேவையான ஆவணங்களைச் சரிபார்க்கவும்."
+        }
+      }
+    },
+    {
+      "slug": "form-rejected",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "Form rejected / Rewrite the form",
+          "simple_meaning": "One or more boxes on your paper form had a mistake, unclear writing, or missing signature.",
+          "next_step": "Ask politely: \"Which box needs to be fixed?\" then open the Form Guide."
+        },
+        "ta": {
+          "phrase": "படிவம் நிராகரிக்கப்பட்டது / மீண்டும் எழுதுங்கள்",
+          "simple_meaning": "உங்கள் காகிதப் படிவத்தில் ஏதேனும் கட்டம் தவறாக, தெளிவில்லாமல் அல்லது கையொப்பம் இல்லாமல் உள்ளது.",
+          "next_step": "\"எந்தக் கட்டத்தைச் சரிசெய்ய வேண்டும்?\" எனக் கேட்டு படிவ வழிகாட்டியைப் பாருங்கள்."
+        }
+      }
+    },
+    {
+      "slug": "bring-address-proof",
+      "source_key": "rbi-kyc",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "Bring address proof",
+          "simple_meaning": "The staff needs an official document showing your current home address.",
+          "next_step": "Ask which exact address documents the branch accepts before returning home."
+        },
+        "ta": {
+          "phrase": "முகவரி சான்று கொண்டு வாருங்கள்",
+          "simple_meaning": "உங்கள் தற்போதைய வீட்டு முகவரி உள்ள அதிகாரப்பூர்வ ஆவணத்தை வங்கி கேட்கிறது.",
+          "next_step": "வீட்டிற்குச் செல்லும் முன் எந்த ஆவணங்களை ஏற்பார்கள் என்பதை உறுதிப்படுத்தவும்."
+        }
+      }
+    },
+    {
+      "slug": "self-attest-copy",
+      "source_key": "rbi-services",
+      "is_sample": true,
+      "translations": {
+        "en": {
+          "phrase": "Self-attest the photocopy",
+          "simple_meaning": "Write your own signature and today's date in the blank space on your photocopy.",
+          "next_step": "Sign and date only on the photocopy, never on blank white paper."
+        },
+        "ta": {
+          "phrase": "நகலில் சுய கையொப்பம் போடுங்கள்",
+          "simple_meaning": "உங்கள் ஆவண நகலின் காலி இடத்தில் உங்கள் கையொப்பத்தையும் இன்றைய தேதியையும் எழுதுங்கள்.",
+          "next_step": "நகலில் மட்டுமே கையொப்பமிடவும்; வெற்றுத் தாளில் வேண்டாம்."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[project]
+name = "bank-saathi-backend"
+version = "0.1.0"
+description = "Bank Saathi AI FastAPI Backend (Phase 1 Core Guidance)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
