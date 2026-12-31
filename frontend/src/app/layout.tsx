@@ -1,26 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans, Noto_Sans_Tamil } from "next/font/google";
 import { I18nProvider } from "@/lib/i18n";
 import "./globals.css";
-
-const notoSans = Noto_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "700", "800"],
-  variable: "--font-noto-sans",
-  display: "swap",
-});
-
-const notoSansTamil = Noto_Sans_Tamil({
-  subsets: ["tamil"],
-  weight: ["400", "500", "700", "800"],
-  variable: "--font-noto-sans-tamil",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Bank Saathi AI — Accessible Multilingual Banking Guide",
   description:
-    "Simple, independent banking guidance in Tamil and English. Checklists, step-by-step preparation, and offline-ready progress tracking.",
+    "Simple, independent banking guidance in Tamil, Hindi, and English. Checklists, step-by-step preparation, and offline-ready progress tracking.",
   manifest: "/manifest.json",
 };
 
@@ -36,7 +21,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${notoSans.variable} ${notoSansTamil.variable}`}>
+    <html lang="en">
       <body className="antialiased">
         <a
           href="#main-content"

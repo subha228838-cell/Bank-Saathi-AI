@@ -64,8 +64,8 @@ const config: Config = {
         full: "9999px",
       },
       fontFamily: {
-        sans: ["var(--font-noto-sans)", "var(--font-noto-sans-tamil)", "sans-serif"],
-        tamil: ["var(--font-noto-sans-tamil)", "var(--font-noto-sans)", "sans-serif"],
+        sans: ['"Noto Sans"', '"Noto Sans Tamil"', '"Noto Sans Devanagari"', '"Nirmala UI"', '"Latha"', '"Mangal"', "system-ui", "-apple-system", '"Segoe UI"', "sans-serif"],
+        tamil: ['"Noto Sans Tamil"', '"Nirmala UI"', '"Latha"', "system-ui", "sans-serif"],
       },
       fontSize: {
         "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.5px", fontWeight: "800" }],

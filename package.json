@@ -4,7 +4,7 @@
   "private": true,
   "description": "Bank Saathi AI monorepo root wrapper for Render & CI builds",
   "engines": {
-    "node": ">=20.0.0"
+    "node": "22.x"
   },
   "scripts": {
     "build": "npm --prefix frontend install --no-audit --no-fund && npm --prefix frontend run build",
