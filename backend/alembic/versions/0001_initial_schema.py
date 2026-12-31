@@ -10,6 +10,7 @@ from collections.abc import Sequence
 from alembic import op
 import sqlalchemy as sa
 
+from app.core.config import get_settings
 from app.core.database import Base
 from app import models  # noqa: F401
 
@@ -21,12 +22,13 @@ depends_on: str | Sequence[str] | None = None
 
 def upgrade() -> None:
     bind = op.get_bind()
-    if bind.dialect.name == "postgresql":
+    use_pgvector = get_settings().use_pgvector
+    if bind.dialect.name == "postgresql" and use_pgvector:
         op.execute(sa.text("CREATE EXTENSION IF NOT EXISTS vector"))
 
     Base.metadata.create_all(bind=bind)
 
-    if bind.dialect.name == "postgresql":
+    if bind.dialect.name == "postgresql" and use_pgvector:
         op.execute(
             sa.text(
                 "CREATE INDEX IF NOT EXISTS ix_content_chunks_embedding_hnsw "

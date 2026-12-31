@@ -27,6 +27,7 @@ class Settings(BaseSettings):
     # Primary DB: PostgreSQL 16 + pgvector
     # Local fallback/testing: sqlite:///./banksaathi_dev.db
     database_url: str = "sqlite:///./banksaathi_dev.db"
+    use_pgvector: bool = True
 
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
 
@@ -47,7 +48,13 @@ class Settings(BaseSettings):
     translation_provider: str = "manual"
 
     @model_validator(mode="after")
-    def _validate_production_secret(self) -> "Settings":
+    def _normalize_and_validate(self) -> "Settings":
+        # Render / Heroku provide postgres:// or postgresql://; SQLAlchemy + psycopg3 expects postgresql+psycopg://
+        if self.database_url.startswith("postgres://"):
+            self.database_url = "postgresql+psycopg://" + self.database_url[len("postgres://"):]
+        elif self.database_url.startswith("postgresql://"):
+            self.database_url = "postgresql+psycopg://" + self.database_url[len("postgresql://"):]
+
         if self.app_env == "production":
             if self.admin_jwt_secret in _PLACEHOLDER_SECRETS or len(self.admin_jwt_secret) < 32:
                 raise ValueError(

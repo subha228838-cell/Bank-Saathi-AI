@@ -36,7 +36,7 @@ class EmbeddingVector(TypeDecorator[list[float]]):
         self.dim = dim
 
     def load_dialect_impl(self, dialect: Dialect) -> Any:
-        if dialect.name == "postgresql":
+        if dialect.name == "postgresql" and get_settings().use_pgvector:
             from pgvector.sqlalchemy import Vector
 
             return dialect.type_descriptor(Vector(self.dim))

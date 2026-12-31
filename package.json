@@ -1,0 +1,16 @@
+{
+  "name": "bank-saathi-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bank Saathi AI monorepo root wrapper for Render & CI builds",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm --prefix frontend install --no-audit --no-fund && npm --prefix frontend run build",
+    "start": "npm --prefix frontend run start",
+    "dev": "npm --prefix frontend run dev",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test": "npm --prefix frontend test"
+  }
+}

@@ -47,3 +47,13 @@ def test_verified_branch_counter_numbers_br5(client: TestClient, db_session: Ses
         s["counter_label"] == "Ask at the enquiry desk"
         for s in res_no_branch.json()["steps"]
     )
+
+
+def test_render_database_url_normalization() -> None:
+    from app.core.config import Settings
+
+    s1 = Settings(database_url="postgres://user:pass@host:5432/db")
+    assert s1.database_url == "postgresql+psycopg://user:pass@host:5432/db"
+
+    s2 = Settings(database_url="postgresql://user:pass@host:5432/db")
+    assert s2.database_url == "postgresql+psycopg://user:pass@host:5432/db"
